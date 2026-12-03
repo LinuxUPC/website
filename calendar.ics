@@ -1,0 +1,101 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//LinuxUPC//Activitats//CA
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:LinuxUPC
+X-WR-CALDESC:Activitats i esdeveniments de LinuxUPC
+X-WR-TIMEZONE:Europe/Madrid
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:Europe/Madrid
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:install-party-2026@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20260916T090000
+DTEND;TZID=Europe/Madrid:20260916T200000
+SUMMARY:Install Party 2026
+LOCATION:Aula A2204
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil i fer els primer
+ s passos amb el programari lliure. Sessions d'1h.\nInscripcions: https://f
+ orms.gle/zmJtUgMHM1E3FdPQ8
+URL:https://forms.gle/zmJtUgMHM1E3FdPQ8
+END:VEVENT
+BEGIN:VEVENT
+UID:install-party-2025-1@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20250917T080000
+DTEND;TZID=Europe/Madrid:20250917T110000
+SUMMARY:Install Party 2025 (1r interval)
+LOCATION:Aula A5E02
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil. Sessions d'1h.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:install-party-2025-2@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20250917T110000
+DTEND;TZID=Europe/Madrid:20250917T120000
+SUMMARY:Install Party 2025 (2n interval)
+LOCATION:Aula A5104
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil. Sessions d'1h.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:install-party-2025-3@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20250917T120000
+DTEND;TZID=Europe/Madrid:20250917T200000
+SUMMARY:Install Party 2025 (3r interval)
+LOCATION:Aula A5E02
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil. Sessions d'1h.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:git-workshop-2025@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20250226T120000
+DTEND;TZID=Europe/Madrid:20250226T140000
+SUMMARY:Git Workshop
+LOCATION:Aula A5001
+DESCRIPTION:Taller pràctic de Git i GitHub: commits\, branches\, merges i 
+ pull requests.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:install-party-2024-1@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20240918T100000
+DTEND;TZID=Europe/Madrid:20240918T150000
+SUMMARY:Install Party 2024 (1r interval)
+LOCATION:Aula A6104
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil. Sessions d'1h.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+BEGIN:VEVENT
+UID:install-party-2024-2@linuxupc.org
+DTSTAMP:20261203T110000Z
+DTSTART;TZID=Europe/Madrid:20240918T150000
+DTEND;TZID=Europe/Madrid:20240918T190000
+SUMMARY:Install Party 2024 (2n interval)
+LOCATION:Aula A6105
+DESCRIPTION:Jornada per instal·lar Linux al teu portàtil. Sessions d'1h.
+URL:https://linuxupc.org/activities.html
+END:VEVENT
+END:VCALENDAR
